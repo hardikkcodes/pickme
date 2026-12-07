@@ -1,5 +1,7 @@
 # PickMe — Codeforces-Inspired Hackathon Lister
 
+Repository: <https://github.com/hardikkcodes/pickme>
+
 A full-stack hackathon tracker with a classic Codeforces-style UI. It aggregates
 popular hackathons from Devpost, Devfolio and Major League Hacking, shows real
 register links, and lets you track which ones you've applied to (stored locally
@@ -84,21 +86,20 @@ data in the background. The **↻ Refresh** button forces a re-fetch.
 
 ## Deploy to Vercel
 
-### Step 1: Push to GitHub
+### Step 1: Get the repository
+
+The project is already published at
+<https://github.com/hardikkcodes/pickme>. To work from a fresh clone:
 
 ```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/pickme.git
-git push -u origin main
+git clone https://github.com/hardikkcodes/pickme.git
+cd pickme
 ```
 
 ### Step 2: Import in Vercel
 
 1. Go to [vercel.com](https://vercel.com) → **Add New Project**
-2. Import the `pickme` repository
+2. Import the `hardikkcodes/pickme` repository
 3. **Set Root Directory to `web`** — this is required; `package.json` lives there
 4. Framework preset: **Next.js** (auto-detected)
 5. Click **Deploy**
@@ -111,7 +112,7 @@ In Vercel → Project → **Settings → Environment Variables**:
 
 | Variable | Value | Example |
 |----------|-------|---------|
-| `NEXT_PUBLIC_GITHUB_REPO` | `owner/repo` | `hardikk/pickme` |
+| `NEXT_PUBLIC_GITHUB_REPO` | `owner/repo` | `hardikkcodes/pickme` |
 | `NEXT_PUBLIC_GITHUB_BRANCH` | Branch with the data | `main` |
 
 These make the browser fetch the daily-updated JSON from
