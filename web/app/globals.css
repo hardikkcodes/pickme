@@ -1,0 +1,314 @@
+/* ============================================================
+   Classic Codeforces-style light theme
+   Dark header bar · blue logo · white content · bordered tables
+   ============================================================ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    background: #ffffff;
+    color: #000000;
+    font-family: Verdana, Arial, Tahoma, sans-serif;
+    font-size: 13px;
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  * { box-sizing: border-box; }
+
+  a {
+    color: #0055aa;
+    text-decoration: none;
+  }
+  a:hover { text-decoration: underline; }
+}
+
+@layer components {
+  /* ---------- Header (classic CF dark bar) ---------- */
+  .cf-header {
+    background: #2d2d2d;
+    border-bottom: 1px solid #1a1a1a;
+    padding: 0;
+  }
+
+  .cf-header-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 46px;
+  }
+
+  .cf-logo {
+    color: #6db3f2;
+    font-family: "Trebuchet MS", Verdana, Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    text-shadow: 1px 1px 0 #102030;
+  }
+  .cf-logo:hover { text-decoration: none; color: #9ccdf7; }
+
+  .cf-header-nav {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    height: 100%;
+  }
+
+  .cf-header-nav a,
+  .cf-header-nav button {
+    color: #dddddd;
+    font-size: 12.5px;
+    font-family: Verdana, Arial, sans-serif;
+    padding: 0 10px;
+    height: 100%;
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+  .cf-header-nav a:hover,
+  .cf-header-nav button:hover {
+    background: #3d3d3d;
+    color: #ffffff;
+    text-decoration: none;
+  }
+  .cf-header-nav .active {
+    color: #ffffff;
+    font-weight: bold;
+    background: #3d3d3d;
+  }
+
+  /* ---------- Page layout ---------- */
+  .cf-main {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 12px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .cf-content { flex: 1; min-width: 0; }
+  .cf-sidebar { width: 270px; flex-shrink: 0; }
+
+  /* ---------- Boxes ---------- */
+  .cf-box {
+    border: 1px solid #cccccc;
+    background: #ffffff;
+    margin-bottom: 12px;
+  }
+
+  .cf-box-header {
+    background: #f0f0f0;
+    border-bottom: 1px solid #cccccc;
+    padding: 5px 8px;
+    font-weight: bold;
+    font-size: 13px;
+    color: #000000;
+  }
+
+  .cf-box-header .arrows { color: #999999; margin-right: 4px; }
+
+  .cf-box-content { padding: 8px; }
+  .cf-box-content.pad0 { padding: 0; }
+
+  /* ---------- Data table (classic CF contest table) ---------- */
+  .cf-datatable {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+    background: #ffffff;
+  }
+
+  .cf-datatable th {
+    background: #f0f0f0;
+    color: #000000;
+    font-weight: bold;
+    text-align: left;
+    padding: 4px 6px;
+    border: 1px solid #cccccc;
+    font-size: 12px;
+    white-space: nowrap;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  .cf-datatable td {
+    padding: 4px 6px;
+    border: 1px solid #e6e6e6;
+    color: #000000;
+    vertical-align: middle;
+  }
+
+  .cf-datatable tbody tr:nth-child(even) td { background: #fafafa; }
+  .cf-datatable tbody tr:hover td { background: #eaf3ff; }
+
+  /* ---------- Buttons ---------- */
+  .cf-btn {
+    background: #f5f5f5;
+    border: 1px solid #bbbbbb;
+    color: #000000;
+    padding: 2px 10px;
+    font-size: 12px;
+    font-family: Verdana, Arial, sans-serif;
+    cursor: pointer;
+    border-radius: 2px;
+    text-decoration: none;
+    display: inline-block;
+    white-space: nowrap;
+  }
+
+  .cf-btn:hover {
+    background: #e8e8e8;
+    border-color: #888888;
+    text-decoration: none;
+  }
+
+  .cf-btn.primary {
+    background: #0088cc;
+    border-color: #0077bb;
+    color: #ffffff;
+    font-weight: bold;
+  }
+  .cf-btn.primary:hover { background: #0077bb; }
+
+  .cf-btn.applied {
+    background: #e6f4ea;
+    border-color: #7fb98a;
+    color: #1e7145;
+    font-weight: bold;
+  }
+  .cf-btn.applied:hover { background: #d5ecdb; }
+
+  /* ---------- Filters ---------- */
+  .cf-filters {
+    font-size: 12.5px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .cf-filters label {
+    color: #333333;
+    font-weight: bold;
+    font-size: 12px;
+    margin-right: 4px;
+  }
+
+  .cf-filters select,
+  .cf-filters input[type="text"] {
+    background: #ffffff;
+    border: 1px solid #aaaaaa;
+    color: #000000;
+    padding: 2px 4px;
+    font-size: 12.5px;
+    font-family: Verdana, Arial, sans-serif;
+    border-radius: 2px;
+  }
+
+  .cf-filters select:focus,
+  .cf-filters input[type="text"]:focus {
+    outline: none;
+    border-color: #0088cc;
+  }
+
+  /* ---------- Badges ---------- */
+  .cf-tag {
+    display: inline-block;
+    padding: 0px 6px;
+    border: 1px solid #bbbbbb;
+    border-radius: 3px;
+    font-size: 10.5px;
+    font-weight: bold;
+    line-height: 16px;
+    white-space: nowrap;
+    background: #f8f8f8;
+    color: #444444;
+  }
+
+  .cf-tag.ai       { background: #e8f2fc; color: #1a5a9a; border-color: #a8ccec; }
+  .cf-tag.iot      { background: #eef7e6; color: #4a7a1a; border-color: #b8d99a; }
+  .cf-tag.embedded { background: #fdf1e6; color: #9a5a1a; border-color: #ecc9a8; }
+  .cf-tag.open     { background: #f6eaf6; color: #7a2a7a; border-color: #d9a8d9; }
+
+  .cf-tag.mode { background: #f4f4f4; color: #555555; border-color: #cccccc; }
+  .cf-tag.mode.online  { background: #e6f6ee; color: #1a7a4a; border-color: #9ad9b8; }
+  .cf-tag.mode.offline { background: #fdf1e6; color: #9a5a1a; border-color: #ecc9a8; }
+  .cf-tag.mode.hybrid  { background: #f7f4e0; color: #7a6a10; border-color: #ddd28e; }
+
+  /* ---------- Countdown ---------- */
+  .cf-countdown {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+  .cf-countdown.live  { color: #2e7d32; }
+  .cf-countdown.soon  { color: #d97a00; }
+  .cf-countdown.ended { color: #999999; }
+
+  /* ---------- Sidebar info ---------- */
+  .cf-info {
+    font-size: 12px;
+    color: #333333;
+    line-height: 1.55;
+  }
+  .cf-info strong { color: #000000; }
+  .cf-info ul { margin: 4px 0 0 0; padding-left: 18px; }
+  .cf-info li { margin-bottom: 3px; }
+
+  /* ---------- Footer ---------- */
+  .cf-footer {
+    border-top: 1px solid #cccccc;
+    background: #f8f8f8;
+    padding: 12px;
+    font-size: 11px;
+    color: #777777;
+    text-align: center;
+    margin-top: 12px;
+  }
+
+  /* ---------- States ---------- */
+  .cf-empty, .cf-loading {
+    text-align: center;
+    padding: 30px 12px;
+    color: #777777;
+    font-size: 13px;
+  }
+
+  .cf-error { color: #cc0000; }
+
+  /* ---------- Stat summary row ---------- */
+  .cf-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 12px;
+    color: #555555;
+  }
+  .cf-stats .stat {
+    border: 1px solid #dddddd;
+    background: #fafafa;
+    padding: 2px 8px;
+    border-radius: 3px;
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 900px) {
+    .cf-main { flex-direction: column; }
+    .cf-sidebar { width: 100%; }
+    .cf-header-inner { flex-wrap: wrap; height: auto; padding: 6px 12px; gap: 4px; }
+  }
+}
