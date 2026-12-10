@@ -1,55 +1,7 @@
 {
-  "updated_at": "2026-12-09T19:42:39.958033+00:00",
+  "updated_at": "2026-12-10T21:39:02.451487+00:00",
   "total": 120,
   "hackathons": [
-    {
-      "id": "devpost-build-your-first-ai-app-2026-10-27t00-00-00-00-00",
-      "title": "Build Your First AI App",
-      "start": "2026-10-27T00:00:00+00:00",
-      "end": "2026-12-09T23:59:59+00:00",
-      "url": "https://build-your-first-ai-app.devpost.com/",
-      "source": "Devpost",
-      "mode": "Online",
-      "location": "Online",
-      "theme": "AI",
-      "description": "Yasir Insights",
-      "prizes": "$0",
-      "participants": "1,082",
-      "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.730522+00:00"
-    },
-    {
-      "id": "devpost-creators-ai-winter-challenge-2026-11-19t00-00-00-00-00",
-      "title": "Creators AI Winter Challenge",
-      "start": "2026-11-19T00:00:00+00:00",
-      "end": "2026-12-09T23:59:59+00:00",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "source": "Devpost",
-      "mode": "Online",
-      "location": "Online",
-      "theme": "AI",
-      "description": "Creators AI",
-      "prizes": "$0",
-      "participants": "276",
-      "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.172195+00:00"
-    },
-    {
-      "id": "devpost-safespace-hacks-judges-needed-2026-10-17t00-00-00-00-00",
-      "title": "SafeSpace Hacks - Judges Needed",
-      "start": "2026-10-17T00:00:00+00:00",
-      "end": "2026-12-09T23:59:59+00:00",
-      "url": "https://safespace-hacks.devpost.com/",
-      "source": "Devpost",
-      "mode": "Online",
-      "location": "Online",
-      "theme": "Open to All",
-      "description": "SafeSpace",
-      "prizes": "$280",
-      "participants": "698",
-      "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.730748+00:00"
-    },
     {
       "id": "devpost-ai-openbuild-2026-11-05t00-00-00-00-00",
       "title": "AI OpenBuild",
@@ -62,9 +14,9 @@
       "theme": "AI",
       "description": "AI OpenBuild",
       "prizes": "$150",
-      "participants": "639",
+      "participants": "693",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.730802+00:00"
+      "scraped_at": "2026-12-10T21:38:59.918496+00:00"
     },
     {
       "id": "devpost-green-shift-hacks-2026-10-18t00-00-00-00-00",
@@ -78,9 +30,9 @@
       "theme": "Open to All",
       "description": "HackathonForEveryone",
       "prizes": "$125",
-      "participants": "401",
+      "participants": "417",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.943958+00:00"
+      "scraped_at": "2026-12-10T21:39:00.031947+00:00"
     },
     {
       "id": "devpost-peninsula-innovation-hackathon-2026-11-10t00-00-00-00-00",
@@ -94,9 +46,9 @@
       "theme": "Open to All",
       "description": "bayhacks",
       "prizes": "$0",
-      "participants": "88",
+      "participants": "103",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.385190+00:00"
+      "scraped_at": "2026-12-10T21:39:00.345208+00:00"
     },
     {
       "id": "devpost-taskforge-2026-10-17t00-00-00-00-00",
@@ -110,9 +62,9 @@
       "theme": "Open to All",
       "description": "HackathonForEveryone",
       "prizes": "$0",
-      "participants": "306",
+      "participants": "314",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.172116+00:00"
+      "scraped_at": "2026-12-10T21:39:00.032246+00:00"
     },
     {
       "id": "devpost-aws-msp-ai-hackathon-2026-11-02t00-00-00-00-00",
@@ -126,9 +78,25 @@
       "theme": "AI",
       "description": "AWS",
       "prizes": "$64,000",
-      "participants": "783",
+      "participants": "808",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.730469+00:00"
+      "scraped_at": "2026-12-10T21:38:59.918348+00:00"
+    },
+    {
+      "id": "devpost-creators-ai-winter-challenge-2026-11-19t00-00-00-00-00",
+      "title": "Creators AI Winter Challenge",
+      "start": "2026-11-19T00:00:00+00:00",
+      "end": "2026-12-11T23:59:59+00:00",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "source": "Devpost",
+      "mode": "Online",
+      "location": "Online",
+      "theme": "AI",
+      "description": "Creators AI",
+      "prizes": "$0",
+      "participants": "289",
+      "institute": "",
+      "scraped_at": "2026-12-10T21:39:00.172326+00:00"
     },
     {
       "id": "devpost-relate-by-neo4j-hackathon-2026-11-11t00-00-00-00-00",
@@ -142,9 +110,9 @@
       "theme": "AI",
       "description": "Neo4j",
       "prizes": "$0",
-      "participants": "1,738",
+      "participants": "1,847",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.525866+00:00"
+      "scraped_at": "2026-12-10T21:38:59.820223+00:00"
     },
     {
       "id": "devfolio-hackodisha-6-0-2026-12-11t18-30-00-00-00",
@@ -158,9 +126,9 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "2687",
+      "participants": "2867",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.381720+00:00"
+      "scraped_at": "2026-12-10T21:39:02.080548+00:00"
     },
     {
       "id": "devpost-innovateher-hackathon-girls-who-code-2026-11-10t00-00-00-00-00",
@@ -174,9 +142,9 @@
       "theme": "Open to All",
       "description": "Girls Who Code",
       "prizes": "$0",
-      "participants": "345",
+      "participants": "357",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.944058+00:00"
+      "scraped_at": "2026-12-10T21:39:00.032145+00:00"
     },
     {
       "id": "devpost-qnx-global-hackathon-2026-11-02t00-00-00-00-00",
@@ -190,9 +158,9 @@
       "theme": "IoT",
       "description": "QNX",
       "prizes": "$50,000",
-      "participants": "4,365",
+      "participants": "4,502",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.525718+00:00"
+      "scraped_at": "2026-12-10T21:38:59.820007+00:00"
     },
     {
       "id": "devpost-silicon-valley-buildathon-2026-11-08t00-00-00-00-00",
@@ -206,9 +174,9 @@
       "theme": "Open to All",
       "description": "Silicon Hacks Team",
       "prizes": "$500",
-      "participants": "514",
+      "participants": "543",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.943810+00:00"
+      "scraped_at": "2026-12-10T21:38:59.918753+00:00"
     },
     {
       "id": "devpost-ml-empowerment-build-challenge-4-0-250k-in-prizes-2026-11-01t00-00-00-00-00",
@@ -222,9 +190,9 @@
       "theme": "AI",
       "description": "ML Empowerment Foundation",
       "prizes": "$0",
-      "participants": "534",
+      "participants": "551",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.943721+00:00"
+      "scraped_at": "2026-12-10T21:38:59.918535+00:00"
     },
     {
       "id": "devpost-ugreen-hackathon-2026-on-ai-nas-2026-10-22t00-00-00-00-00",
@@ -238,9 +206,9 @@
       "theme": "AI",
       "description": "UGREEN",
       "prizes": "$46,000",
-      "participants": "2,822",
+      "participants": "2,852",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.525803+00:00"
+      "scraped_at": "2026-12-10T21:38:59.820127+00:00"
     },
     {
       "id": "devfolio-hacknorth-polar-edition-2026-12-17t03-30-00-00-00",
@@ -254,9 +222,9 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "231",
+      "participants": "391",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.381858+00:00"
+      "scraped_at": "2026-12-10T21:39:02.080740+00:00"
     },
     {
       "id": "devfolio-hackfinity27-2026-12-15t19-15-00-00-00",
@@ -270,9 +238,9 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "173",
+      "participants": "228",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.381792+00:00"
+      "scraped_at": "2026-12-10T21:39:02.080646+00:00"
     },
     {
       "id": "devpost-ai-agents-for-founders-challenge-hetic-2026-2026-11-04t00-00-00-00-00",
@@ -286,9 +254,9 @@
       "theme": "AI",
       "description": "HETIC",
       "prizes": "€1,000",
-      "participants": "813",
+      "participants": "825",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.730558+00:00"
+      "scraped_at": "2026-12-10T21:38:59.918429+00:00"
     },
     {
       "id": "devpost-innovate-for-impact-2026-11-29t00-00-00-00-00",
@@ -302,9 +270,9 @@
       "theme": "Open to All",
       "description": "GlobalInnovationLeague",
       "prizes": "$0",
-      "participants": "183",
+      "participants": "187",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.172410+00:00"
+      "scraped_at": "2026-12-10T21:39:00.172598+00:00"
     },
     {
       "id": "devpost-stem-for-tomorrow-2026-11-30t00-00-00-00-00",
@@ -318,9 +286,9 @@
       "theme": "Open to All",
       "description": "GlobalInnovationLeague",
       "prizes": "$100",
-      "participants": "242",
+      "participants": "260",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.172293+00:00"
+      "scraped_at": "2026-12-10T21:39:00.172462+00:00"
     },
     {
       "id": "devpost-accessed-hacks-2026-10-17t00-00-00-00-00",
@@ -334,9 +302,9 @@
       "theme": "Open to All",
       "description": "AccessEDnpo",
       "prizes": "$225",
-      "participants": "430",
+      "participants": "439",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.943913+00:00"
+      "scraped_at": "2026-12-10T21:39:00.031883+00:00"
     },
     {
       "id": "devpost-global-perceive-drawing-challenge-2026-11-23t00-00-00-00-00",
@@ -350,9 +318,9 @@
       "theme": "Open to All",
       "description": "Perceive",
       "prizes": "$50",
-      "participants": "78",
+      "participants": "83",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.385242+00:00"
+      "scraped_at": "2026-12-10T21:39:00.683336+00:00"
     },
     {
       "id": "devpost-arbiter-hacks-v1-2026-10-20t00-00-00-00-00",
@@ -366,9 +334,9 @@
       "theme": "AI",
       "description": "Arbiter",
       "prizes": "$7,800",
-      "participants": "2,087",
+      "participants": "2,155",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.525830+00:00"
+      "scraped_at": "2026-12-10T21:38:59.820176+00:00"
     },
     {
       "id": "devpost-codegeist-2026-build-with-context-ship-with-confidence-2026-10-27t00-00-00-00-00",
@@ -382,9 +350,9 @@
       "theme": "AI",
       "description": "Atlassian",
       "prizes": "$120,000",
-      "participants": "9,086",
+      "participants": "9,374",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.525660+00:00"
+      "scraped_at": "2026-12-10T21:38:59.819929+00:00"
     },
     {
       "id": "devpost-inceptrix-3-0-2026-11-05t00-00-00-00-00",
@@ -398,9 +366,9 @@
       "theme": "Open to All",
       "description": "Tech Council - Jain Univeristy",
       "prizes": "₹ 0",
-      "participants": "149",
+      "participants": "154",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.384868+00:00"
+      "scraped_at": "2026-12-10T21:39:00.172718+00:00"
     },
     {
       "id": "devpost-mca-2026-projects-2026-02-27t00-00-00-00-00",
@@ -414,9 +382,9 @@
       "theme": "Open to All",
       "description": "Mizzou Computing Association",
       "prizes": "$0",
-      "participants": "36",
+      "participants": "37",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.571289+00:00"
+      "scraped_at": "2026-12-10T21:39:00.683799+00:00"
     },
     {
       "id": "devpost-slay-hacks-2026-11-07t00-00-00-00-00",
@@ -430,9 +398,9 @@
       "theme": "AI",
       "description": "cite & slayy",
       "prizes": "$4,500",
-      "participants": "1,298",
+      "participants": "1,331",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.730440+00:00"
+      "scraped_at": "2026-12-10T21:38:59.918308+00:00"
     },
     {
       "id": "devpost-genhacks-2026-11-01t00-00-00-00-00",
@@ -446,9 +414,9 @@
       "theme": "IoT",
       "description": "Shail & Sharaf",
       "prizes": "$CAD 1,050",
-      "participants": "1,301",
+      "participants": "1,342",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.730377+00:00"
+      "scraped_at": "2026-12-10T21:38:59.918258+00:00"
     },
     {
       "id": "devfolio-ethchiangmai-longevity-hackathon-2026-2026-12-26t01-00-00-00-00",
@@ -462,9 +430,9 @@
       "theme": "AI",
       "description": "",
       "prizes": "",
-      "participants": "237",
+      "participants": "254",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.381899+00:00"
+      "scraped_at": "2026-12-10T21:39:02.080798+00:00"
     },
     {
       "id": "devpost-global-open-source-competition-elite-coders-winter-of-code-2026-11-29t00-00-00-00-",
@@ -478,9 +446,9 @@
       "theme": "Open to All",
       "description": "elite coders",
       "prizes": "$0",
-      "participants": "56",
+      "participants": "62",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.571168+00:00"
+      "scraped_at": "2026-12-10T21:39:00.683558+00:00"
     },
     {
       "id": "devpost-innovart-2027-art-and-technology-hack-day-2026-08-23t00-00-00-00-00",
@@ -494,25 +462,9 @@
       "theme": "Open to All",
       "description": "Binnovative",
       "prizes": "$0",
-      "participants": "446",
+      "participants": "453",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.943865+00:00"
-    },
-    {
-      "id": "devpost-codeathon-27-2026-12-07t00-00-00-00-00",
-      "title": "Codeathon '27",
-      "start": "2026-12-07T00:00:00+00:00",
-      "end": "2027-01-06T23:59:59+00:00",
-      "url": "https://codeathon-27.devpost.com/",
-      "source": "Devpost",
-      "mode": "Online",
-      "location": "Online",
-      "theme": "AI",
-      "description": "SECE",
-      "prizes": "₹ 35,000",
-      "participants": "31",
-      "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.813977+00:00"
+      "scraped_at": "2026-12-10T21:39:00.031813+00:00"
     },
     {
       "id": "mlh-sb-hacks-xiii-2027-01-09t13-30-00-00-00",
@@ -528,23 +480,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.956082+00:00"
-    },
-    {
-      "id": "devfolio-ctf-cicada-2026-2026-12-10t06-30-00-00-00",
-      "title": "CTF CICADA 2026",
-      "start": "2026-12-10T06:30:00+00:00",
-      "end": "2027-01-10T18:29:00+00:00",
-      "url": "https://ctf-cicada26.devfolio.co",
-      "source": "Devfolio",
-      "mode": "Online",
-      "location": "Online",
-      "theme": "Open to All",
-      "description": "",
-      "prizes": "",
-      "participants": "138",
-      "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.381645+00:00"
+      "scraped_at": "2026-12-10T21:39:02.449209+00:00"
     },
     {
       "id": "mlh-shehacks-11-2027-01-08t22-00-00-00-00",
@@ -560,7 +496,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.955891+00:00"
+      "scraped_at": "2026-12-10T21:39:02.448963+00:00"
     },
     {
       "id": "mlh-hack-canada-2027-2027-01-08t22-00-00-00-00",
@@ -576,7 +512,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.955764+00:00"
+      "scraped_at": "2026-12-10T21:39:02.448815+00:00"
     },
     {
       "id": "mlh-deltahacks-2027-01-09t13-00-00-00-00",
@@ -592,7 +528,23 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.955987+00:00"
+      "scraped_at": "2026-12-10T21:39:02.449083+00:00"
+    },
+    {
+      "id": "devpost-ai-in-finance-investing-financial-decisions-2026-12-10t00-00-00-00-00",
+      "title": "AI in Finance: Investing & Financial Decisions",
+      "start": "2026-12-10T00:00:00+00:00",
+      "end": "2027-01-10T23:59:59+00:00",
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "source": "Devpost",
+      "mode": "Online",
+      "location": "Online",
+      "theme": "AI",
+      "description": "Open Health AI Collective",
+      "prizes": "$0",
+      "participants": "12",
+      "institute": "",
+      "scraped_at": "2026-12-10T21:39:00.830562+00:00"
     },
     {
       "id": "devpost-open-agentic-web-challenge-2026-11-11t00-00-00-00-00",
@@ -606,9 +558,9 @@
       "theme": "AI",
       "description": "Cognizant",
       "prizes": "$10,000",
-      "participants": "4,924",
+      "participants": "5,149",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.525698+00:00"
+      "scraped_at": "2026-12-10T21:38:59.819981+00:00"
     },
     {
       "id": "devpost-cloud9-x-jetbrains-sky-s-the-limit-hackathon-2026-2026-11-17t00-00-00-00-00",
@@ -622,9 +574,9 @@
       "theme": "AI",
       "description": "Cloud9",
       "prizes": "$25,000",
-      "participants": "2,746",
+      "participants": "2,872",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.525776+00:00"
+      "scraped_at": "2026-12-10T21:38:59.820089+00:00"
     },
     {
       "id": "devpost-syntax-summit-2026-07-18t00-00-00-00-00",
@@ -638,9 +590,9 @@
       "theme": "AI",
       "description": "Student Organization",
       "prizes": "$0",
-      "participants": "515",
+      "participants": "519",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.943755+00:00"
+      "scraped_at": "2026-12-10T21:39:00.031726+00:00"
     },
     {
       "id": "devpost-code-for-humanity-2026-07-16t00-00-00-00-00",
@@ -654,9 +606,9 @@
       "theme": "AI",
       "description": "nill",
       "prizes": "$0",
-      "participants": "1,149",
+      "participants": "1,155",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.730496+00:00"
+      "scraped_at": "2026-12-10T21:38:59.918384+00:00"
     },
     {
       "id": "devfolio-techacks-5-0-2027-01-15t03-30-00-00-00",
@@ -670,9 +622,9 @@
       "theme": "Embedded",
       "description": "",
       "prizes": "",
-      "participants": "366",
+      "participants": "393",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.382733+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081124+00:00"
     },
     {
       "id": "mlh-techacks-5-0-2027-01-15t13-00-00-00-00",
@@ -688,7 +640,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.956173+00:00"
+      "scraped_at": "2026-12-10T21:39:02.449331+00:00"
     },
     {
       "id": "devfolio-goa-buildathon-27-2027-01-16t03-30-00-00-00",
@@ -702,15 +654,15 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "808",
+      "participants": "832",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.382707+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081279+00:00"
     },
     {
       "id": "mlh-hackbi-x-2027-01-16t14-00-00-00-00",
       "title": "HackBI X",
       "start": "2027-01-16T14:00:00+00:00",
-      "end": "2027-01-17T16:30:00+00:00",
+      "end": "2027-01-17T17:15:00+00:00",
       "url": "https://hackbi.org/",
       "source": "MLH",
       "mode": "Offline",
@@ -720,7 +672,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.956811+00:00"
+      "scraped_at": "2026-12-10T21:39:02.450080+00:00"
     },
     {
       "id": "mlh-uofthacks-2027-01-15t22-00-00-00-00",
@@ -736,7 +688,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.956262+00:00"
+      "scraped_at": "2026-12-10T21:39:02.449440+00:00"
     },
     {
       "id": "mlh-uottahack-9-2027-01-15t22-00-00-00-00",
@@ -752,7 +704,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.956349+00:00"
+      "scraped_at": "2026-12-10T21:39:02.449553+00:00"
     },
     {
       "id": "mlh-nwhacks-2027-01-16t14-00-00-00-00",
@@ -768,7 +720,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.956636+00:00"
+      "scraped_at": "2026-12-10T21:39:02.449868+00:00"
     },
     {
       "id": "mlh-datahacks-2027-01-16t13-00-00-00-00",
@@ -784,7 +736,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.956451+00:00"
+      "scraped_at": "2026-12-10T21:39:02.449660+00:00"
     },
     {
       "id": "mlh-mchacks-14-2027-01-16t13-30-00-00-00",
@@ -800,7 +752,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.956546+00:00"
+      "scraped_at": "2026-12-10T21:39:02.449766+00:00"
     },
     {
       "id": "mlh-qwer-hacks-2027-01-16t14-00-00-00-00",
@@ -816,7 +768,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.956724+00:00"
+      "scraped_at": "2026-12-10T21:39:02.449972+00:00"
     },
     {
       "id": "devpost-syntax-hacks-2026-2026-12-14t00-00-00-00-00",
@@ -830,9 +782,9 @@
       "theme": "Open to All",
       "description": "Syntax Hacks Team",
       "prizes": "$0",
-      "participants": "263",
+      "participants": "286",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:38.032633+00:00"
+      "scraped_at": "2026-12-10T21:39:00.942345+00:00"
     },
     {
       "id": "devpost-cosmo-hacks-2026-2026-12-19t00-00-00-00-00",
@@ -846,9 +798,9 @@
       "theme": "Open to All",
       "description": "Cosmo Hacks",
       "prizes": "$147,105",
-      "participants": "2,525",
+      "participants": "2,617",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.814186+00:00"
+      "scraped_at": "2026-12-10T21:39:00.942140+00:00"
     },
     {
       "id": "devfolio-winter-of-code-6-0-2027-01-09t18-30-00-00-00",
@@ -862,9 +814,9 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "577",
+      "participants": "615",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.382280+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081091+00:00"
     },
     {
       "id": "devpost-aws-partnerships-re-imagined-agents-and-automations-hackathon-2026-11-18t00-00-00-",
@@ -878,9 +830,9 @@
       "theme": "AI",
       "description": "Amazon",
       "prizes": "$40,000",
-      "participants": "26",
+      "participants": "35",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.172345+00:00"
+      "scraped_at": "2026-12-10T21:39:00.172533+00:00"
     },
     {
       "id": "devfolio-hack-with-gdg-s4-2027-01-22t12-30-00-00-00",
@@ -894,9 +846,9 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "1060",
+      "participants": "1071",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.382788+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081207+00:00"
     },
     {
       "id": "devfolio-hack-6-0-2027-01-22t04-30-00-00-00",
@@ -910,9 +862,9 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "462",
+      "participants": "488",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.382839+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081346+00:00"
     },
     {
       "id": "devfolio-devnexus-vidisha-2027-01-24t04-30-00-00-00",
@@ -928,7 +880,7 @@
       "prizes": "",
       "participants": "0",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.383462+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081973+00:00"
     },
     {
       "id": "devfolio-hack-nexus-2027-2027-01-24t03-30-00-00-00",
@@ -942,9 +894,9 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "307",
+      "participants": "322",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.382101+00:00"
+      "scraped_at": "2026-12-10T21:39:02.080948+00:00"
     },
     {
       "id": "mlh-hoya-hacks-2027-01-22t22-00-00-00-00",
@@ -960,7 +912,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.956895+00:00"
+      "scraped_at": "2026-12-10T21:39:02.450193+00:00"
     },
     {
       "id": "mlh-boilermake-xiv-2027-01-22t22-00-00-00-00",
@@ -976,7 +928,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.956981+00:00"
+      "scraped_at": "2026-12-10T21:39:02.450297+00:00"
     },
     {
       "id": "mlh-technova-2027-01-22t23-00-00-00-00",
@@ -992,7 +944,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.957066+00:00"
+      "scraped_at": "2026-12-10T21:39:02.450400+00:00"
     },
     {
       "id": "devpost-twilio-voice-ai-hackathon-2026-12-01t00-00-00-00-00",
@@ -1006,9 +958,9 @@
       "theme": "AI",
       "description": "Twilio",
       "prizes": "$30,000",
-      "participants": "2,795",
+      "participants": "3,063",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.525748+00:00"
+      "scraped_at": "2026-12-10T21:38:59.820049+00:00"
     },
     {
       "id": "devpost-unihacks-2026-11-15t00-00-00-00-00",
@@ -1022,9 +974,9 @@
       "theme": "Open to All",
       "description": "VidOpt LLC",
       "prizes": "$0",
-      "participants": "57",
+      "participants": "59",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.571110+00:00"
+      "scraped_at": "2026-12-10T21:39:00.683622+00:00"
     },
     {
       "id": "devfolio-innerve-11-0-2027-01-29t04-30-00-00-00",
@@ -1038,9 +990,9 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "644",
+      "participants": "678",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.382161+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081020+00:00"
     },
     {
       "id": "devfolio-makeathon-9-0-2027-01-30t05-30-00-00-00",
@@ -1054,9 +1006,9 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "374",
+      "participants": "412",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.382894+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081415+00:00"
     },
     {
       "id": "mlh-ellehacks-2027-01-29t20-30-00-00-00",
@@ -1072,7 +1024,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.957149+00:00"
+      "scraped_at": "2026-12-10T21:39:02.450499+00:00"
     },
     {
       "id": "mlh-qhacks-2027-01-29t22-00-00-00-00",
@@ -1088,7 +1040,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.957232+00:00"
+      "scraped_at": "2026-12-10T21:39:02.450596+00:00"
     },
     {
       "id": "mlh-hackbu-2027-01-30t15-00-00-00-00",
@@ -1104,7 +1056,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.957583+00:00"
+      "scraped_at": "2026-12-10T21:39:02.450992+00:00"
     },
     {
       "id": "mlh-hackhive-2027-01-29t23-30-00-00-00",
@@ -1120,7 +1072,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.957317+00:00"
+      "scraped_at": "2026-12-10T21:39:02.450694+00:00"
     },
     {
       "id": "mlh-makeathon-9-0-2027-01-30t01-11-11-00-00",
@@ -1136,7 +1088,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.957409+00:00"
+      "scraped_at": "2026-12-10T21:39:02.450792+00:00"
     },
     {
       "id": "mlh-code-for-change-2027-01-30t16-00-00-00-00",
@@ -1152,7 +1104,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.957764+00:00"
+      "scraped_at": "2026-12-10T21:39:02.451207+00:00"
     },
     {
       "id": "mlh-leedshack-2027-2027-01-30t15-00-00-00-00",
@@ -1168,7 +1120,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.957676+00:00"
+      "scraped_at": "2026-12-10T21:39:02.451095+00:00"
     },
     {
       "id": "mlh-tamuhack-2027-2027-01-30t14-00-00-00-00",
@@ -1184,7 +1136,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.957496+00:00"
+      "scraped_at": "2026-12-10T21:39:02.450896+00:00"
     },
     {
       "id": "devpost-hackrise-26-2026-11-29t00-00-00-00-00",
@@ -1198,9 +1150,9 @@
       "theme": "AI",
       "description": "Mulearn MBCCET",
       "prizes": "₹ 1,000",
-      "participants": "78",
+      "participants": "83",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.570949+00:00"
+      "scraped_at": "2026-12-10T21:39:00.683383+00:00"
     },
     {
       "id": "devpost-build-with-ai-pico-space-program-2026-11-18t00-00-00-00-00",
@@ -1214,9 +1166,9 @@
       "theme": "AI",
       "description": "XR Bootcamp",
       "prizes": "$51,000",
-      "participants": "883",
+      "participants": "933",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.525894+00:00"
+      "scraped_at": "2026-12-10T21:38:59.820264+00:00"
     },
     {
       "id": "devpost-hackout-2027-2026-11-03t00-00-00-00-00",
@@ -1230,9 +1182,9 @@
       "theme": "Open to All",
       "description": "BranchOut!",
       "prizes": "$3,000",
-      "participants": "247",
+      "participants": "264",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.172244+00:00"
+      "scraped_at": "2026-12-10T21:39:00.172394+00:00"
     },
     {
       "id": "devfolio-haxfinity-2027-02-04t05-00-00-00-00",
@@ -1246,9 +1198,9 @@
       "theme": "AI",
       "description": "",
       "prizes": "",
-      "participants": "783",
+      "participants": "791",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.382927+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081460+00:00"
     },
     {
       "id": "devfolio-convergence-1-0-2027-02-05t03-30-00-00-00",
@@ -1264,7 +1216,7 @@
       "prizes": "",
       "participants": "0",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.383621+00:00"
+      "scraped_at": "2026-12-10T21:39:02.082110+00:00"
     },
     {
       "id": "devfolio-hacksprint-3-0-2027-02-05t02-30-00-00-00",
@@ -1278,9 +1230,9 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "805",
+      "participants": "846",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.381978+00:00"
+      "scraped_at": "2026-12-10T21:39:02.080874+00:00"
     },
     {
       "id": "devfolio-hacktu-8-0-2027-02-06t03-30-00-00-00",
@@ -1294,16 +1246,16 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "3",
+      "participants": "26",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.383215+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081708+00:00"
     },
     {
-      "id": "mlh-hack-brown-2027-2027-02-05t01-11-11-00-00",
-      "title": "Hack@Brown 2027",
-      "start": "2027-02-05T01:11:11+00:00",
-      "end": "2027-02-07T22:30:00+00:00",
-      "url": "https://hackatbrown.org/",
+      "id": "mlh-beachhack-season-8-2027-02-05t19-00-00-00-00",
+      "title": "BeachHack Season 8",
+      "start": "2027-02-05T19:00:00+00:00",
+      "end": "2027-02-07T18:00:00+00:00",
+      "url": "https://www.beachhack.in/",
       "source": "MLH",
       "mode": "Offline",
       "location": "TBA",
@@ -1312,7 +1264,7 @@
       "prizes": "",
       "participants": "",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.957863+00:00"
+      "scraped_at": "2026-12-10T21:39:02.451324+00:00"
     },
     {
       "id": "devpost-developerweek-2027-hackathon-2027-01-25t00-00-00-00-00",
@@ -1326,9 +1278,9 @@
       "theme": "IoT",
       "description": "DevNetwork",
       "prizes": "$11,000",
-      "participants": "611",
+      "participants": "633",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.814201+00:00"
+      "scraped_at": "2026-12-10T21:39:00.942188+00:00"
     },
     {
       "id": "devpost-agentra-2k26-2026-12-04t00-00-00-00-00",
@@ -1342,9 +1294,9 @@
       "theme": "AI",
       "description": "Innovation Hacks",
       "prizes": "$0",
-      "participants": "36",
+      "participants": "38",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.571315+00:00"
+      "scraped_at": "2026-12-10T21:39:00.683736+00:00"
     },
     {
       "id": "devfolio-minefesto-2k27-2027-02-13t02-30-00-00-00",
@@ -1358,9 +1310,9 @@
       "theme": "AI",
       "description": "",
       "prizes": "",
-      "participants": "232",
+      "participants": "251",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.383050+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081567+00:00"
     },
     {
       "id": "devfolio-texus-2027-2027-02-13t04-00-00-00-00",
@@ -1374,9 +1326,9 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "129",
+      "participants": "150",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.383003+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081527+00:00"
     },
     {
       "id": "devfolio-coderave-2-0-2027-02-13t11-30-00-00-00",
@@ -1392,7 +1344,7 @@
       "prizes": "",
       "participants": "0",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.383697+00:00"
+      "scraped_at": "2026-12-10T21:39:02.082187+00:00"
     },
     {
       "id": "devpost-teens-in-ai-global-challenge-2027-2026-11-15t00-00-00-00-00",
@@ -1406,9 +1358,9 @@
       "theme": "AI",
       "description": "Teens in AI",
       "prizes": "$0",
-      "participants": "356",
+      "participants": "366",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.944005+00:00"
+      "scraped_at": "2026-12-10T21:39:00.032073+00:00"
     },
     {
       "id": "devfolio-hack2027-2027-02-18t04-30-00-00-00",
@@ -1422,9 +1374,9 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "668",
+      "participants": "692",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.383298+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081775+00:00"
     },
     {
       "id": "devfolio-doubleslash-5-0-2027-02-27t04-30-00-00-00",
@@ -1438,41 +1390,25 @@
       "theme": "Open to All",
       "description": "",
       "prizes": "",
-      "participants": "188",
+      "participants": "202",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.383130+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081640+00:00"
     },
     {
-      "id": "devpost-gnec-hackathon-2027-winter-compete-for-un-affiliated-ngo-internships-prizes-2027-0",
-      "title": "GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes",
-      "start": "2027-01-26T00:00:00+00:00",
-      "end": "2027-03-26T23:59:59+00:00",
-      "url": "https://gnec-hackathon-2027-winter.devpost.com/",
-      "source": "Devpost",
-      "mode": "Online",
-      "location": "Online",
+      "id": "devfolio-diversion-2k27-2027-03-06t02-30-00-00-00",
+      "title": "Diversion 2k27",
+      "start": "2027-03-06T02:30:00+00:00",
+      "end": "2027-03-07T09:30:00+00:00",
+      "url": "https://diversion2k27.devfolio.co",
+      "source": "Devfolio",
+      "mode": "Offline",
+      "location": "India",
       "theme": "Open to All",
-      "description": "Global NGO Executive Committee",
-      "prizes": "$700",
-      "participants": "115",
+      "description": "",
+      "prizes": "",
+      "participants": "470",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:38.032861+00:00"
-    },
-    {
-      "id": "devpost-machine-age-2027-01-01t00-00-00-00-00",
-      "title": "MACHINE AGE",
-      "start": "2027-01-01T00:00:00+00:00",
-      "end": "2027-03-31T23:59:59+00:00",
-      "url": "https://machineage.devpost.com/",
-      "source": "Devpost",
-      "mode": "Online",
-      "location": "Online",
-      "theme": "AI",
-      "description": "Paramam",
-      "prizes": "$10,000",
-      "participants": "132",
-      "institute": "",
-      "scraped_at": "2026-12-09T19:42:38.032798+00:00"
+      "scraped_at": "2026-12-10T21:39:02.081844+00:00"
     },
     {
       "id": "devfolio-eclipse-7-0-2027-04-02t18-30-00-00-00",
@@ -1488,7 +1424,7 @@
       "prizes": "",
       "participants": "0",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:39.383542+00:00"
+      "scraped_at": "2026-12-10T21:39:02.082040+00:00"
     },
     {
       "id": "devpost-phystech-2027-physical-activity-and-technology-hack-day-2026-11-04t00-00-00-00-00",
@@ -1502,9 +1438,9 @@
       "theme": "Open to All",
       "description": "Binnovative",
       "prizes": "$0",
-      "participants": "43",
+      "participants": "44",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.571245+00:00"
+      "scraped_at": "2026-12-10T21:39:00.683700+00:00"
     },
     {
       "id": "devpost-305-codefest-edition-december-2026-305hackathons-vercel-app",
@@ -1518,9 +1454,9 @@
       "theme": "Open to All",
       "description": "COLORSTACKatFIU",
       "prizes": "$0",
-      "participants": "75",
+      "participants": "79",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.571016+00:00"
+      "scraped_at": "2026-12-10T21:39:00.683471+00:00"
     },
     {
       "id": "devpost-ai-for-humanity",
@@ -1534,9 +1470,25 @@
       "theme": "AI",
       "description": "GlobalInnovationLeague",
       "prizes": "$0",
-      "participants": "162",
+      "participants": "165",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.172449+00:00"
+      "scraped_at": "2026-12-10T21:39:00.172652+00:00"
+    },
+    {
+      "id": "devpost-arioron-think-2026",
+      "title": "Arioron Think 2026",
+      "start": null,
+      "end": null,
+      "url": "https://arioron-think-2026.devpost.com/",
+      "source": "Devpost",
+      "mode": "Online",
+      "location": "Online",
+      "theme": "Open to All",
+      "description": "Arioron",
+      "prizes": "$0",
+      "participants": "16",
+      "institute": "",
+      "scraped_at": "2026-12-10T21:39:00.830450+00:00"
     },
     {
       "id": "devpost-build-4-all",
@@ -1550,9 +1502,9 @@
       "theme": "AI",
       "description": "CS4ALL",
       "prizes": "$0",
-      "participants": "322",
+      "participants": "337",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.944081+00:00"
+      "scraped_at": "2026-12-10T21:39:00.032187+00:00"
     },
     {
       "id": "devpost-biodiscovery-exploring-the-science-of-life",
@@ -1566,25 +1518,9 @@
       "theme": "Open to All",
       "description": "GlobalInnovationLeague",
       "prizes": "$0",
-      "participants": "131",
+      "participants": "133",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.385070+00:00"
-    },
-    {
-      "id": "devpost-brewing-codes-4-0",
-      "title": "Brewing Codes 4.0",
-      "start": null,
-      "end": null,
-      "url": "https://brewing-codes-4-0.devpost.com/",
-      "source": "Devpost",
-      "mode": "Online",
-      "location": "Online",
-      "theme": "AI",
-      "description": "HARD MODE",
-      "prizes": "₹ 100,000",
-      "participants": "114",
-      "institute": "",
-      "scraped_at": "2026-12-09T19:42:38.032886+00:00"
+      "scraped_at": "2026-12-10T21:39:00.345005+00:00"
     },
     {
       "id": "devpost-build-beyond-hackathon",
@@ -1598,9 +1534,9 @@
       "theme": "Open to All",
       "description": "OSC",
       "prizes": "$5,000",
-      "participants": "154",
+      "participants": "161",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:38.032751+00:00"
+      "scraped_at": "2026-12-10T21:39:00.942502+00:00"
     },
     {
       "id": "devpost-csai-research-winter-26",
@@ -1614,25 +1550,25 @@
       "theme": "AI",
       "description": "Cal Poly San Luis Obispo",
       "prizes": "$1,000",
-      "participants": "7",
+      "participants": "11",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.814059+00:00"
+      "scraped_at": "2026-12-10T21:39:00.830592+00:00"
     },
     {
-      "id": "devpost-code-of-law-the-legal-tech-hackathon",
-      "title": "Code of Law: The Legal Tech Hackathon",
+      "id": "devpost-computational-science-challenge",
+      "title": "Computational Science Challenge",
       "start": null,
       "end": null,
-      "url": "https://ucl-legal-tech-hackathon.devpost.com/",
+      "url": "https://computational-science.devpost.com/",
       "source": "Devpost",
-      "mode": "Offline",
-      "location": "University College London",
-      "theme": "AI",
-      "description": "UCL Data Science Society",
+      "mode": "Online",
+      "location": "Online",
+      "theme": "Open to All",
+      "description": "GlobalInnovationLeague",
       "prizes": "$0",
-      "participants": "5",
+      "participants": "31",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.814086+00:00"
+      "scraped_at": "2026-12-10T21:39:00.683864+00:00"
     },
     {
       "id": "devpost-constructed-2026",
@@ -1646,9 +1582,9 @@
       "theme": "AI",
       "description": "LeapOn",
       "prizes": "$500",
-      "participants": "53",
+      "participants": "104",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.571190+00:00"
+      "scraped_at": "2026-12-10T21:39:00.345099+00:00"
     },
     {
       "id": "devpost-dev-winter-of-creativity",
@@ -1662,9 +1598,9 @@
       "theme": "Open to All",
       "description": "Hackspire AI",
       "prizes": "$0",
-      "participants": "109",
+      "participants": "125",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.385139+00:00"
+      "scraped_at": "2026-12-10T21:39:00.345068+00:00"
     },
     {
       "id": "devpost-frontier-26",
@@ -1678,9 +1614,9 @@
       "theme": "AI",
       "description": "LoveHack",
       "prizes": "$0",
-      "participants": "290",
+      "participants": "306",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.172146+00:00"
+      "scraped_at": "2026-12-10T21:39:00.172238+00:00"
     },
     {
       "id": "devpost-forgehacks-december-2026",
@@ -1694,9 +1630,25 @@
       "theme": "AI",
       "description": "ForgeHacks",
       "prizes": "$29,961",
-      "participants": "272",
+      "participants": "344",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:38.032564+00:00"
+      "scraped_at": "2026-12-10T21:39:00.942225+00:00"
+    },
+    {
+      "id": "devpost-future-materials",
+      "title": "Future Materials",
+      "start": null,
+      "end": null,
+      "url": "https://future-materials.devpost.com/",
+      "source": "Devpost",
+      "mode": "Online",
+      "location": "Online",
+      "theme": "Open to All",
+      "description": "GlobalInnovationLeague",
+      "prizes": "$0",
+      "participants": "30",
+      "institute": "",
+      "scraped_at": "2026-12-10T21:39:00.830326+00:00"
     },
     {
       "id": "devpost-genomex-decoding-the-blueprint-of-life",
@@ -1710,9 +1662,9 @@
       "theme": "Open to All",
       "description": "GlobalInnovationLeague",
       "prizes": "$0",
-      "participants": "138",
+      "participants": "140",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.385021+00:00"
+      "scraped_at": "2026-12-10T21:39:00.344936+00:00"
     },
     {
       "id": "devpost-hack4service-acesshack",
@@ -1726,9 +1678,9 @@
       "theme": "Open to All",
       "description": "Hack4Service",
       "prizes": "$35",
-      "participants": "70",
+      "participants": "93",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.571061+00:00"
+      "scraped_at": "2026-12-10T21:39:00.345273+00:00"
     },
     {
       "id": "devpost-hackthefashion-global-26",
@@ -1742,9 +1694,9 @@
       "theme": "AI",
       "description": "AI SKILLS LAB KIET",
       "prizes": "$5,000",
-      "participants": "223",
+      "participants": "259",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.172316+00:00"
+      "scraped_at": "2026-12-10T21:39:00.172495+00:00"
     },
     {
       "id": "devpost-hacktitan",
@@ -1758,9 +1710,9 @@
       "theme": "Open to All",
       "description": "IWU",
       "prizes": "$10,000",
-      "participants": "293",
+      "participants": "296",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.814291+00:00"
+      "scraped_at": "2026-12-10T21:39:00.942284+00:00"
     },
     {
       "id": "devpost-hackstead-winterfest",
@@ -1774,9 +1726,41 @@
       "theme": "AI",
       "description": "Hackstead",
       "prizes": "$2,930",
-      "participants": "129",
+      "participants": "152",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.385093+00:00"
+      "scraped_at": "2026-12-10T21:39:00.344776+00:00"
+    },
+    {
+      "id": "devpost-mel-ai-demo-day-vice-city-game-night",
+      "title": "Mel AI Demo Day & Vice City Game Night",
+      "start": null,
+      "end": null,
+      "url": "https://miami-ai-hackathon.devpost.com/",
+      "source": "Devpost",
+      "mode": "Offline",
+      "location": "miami dade college",
+      "theme": "AI",
+      "description": "mel",
+      "prizes": "$0",
+      "participants": "3",
+      "institute": "",
+      "scraped_at": "2026-12-10T21:39:00.830655+00:00"
+    },
+    {
+      "id": "devpost-meltdown-hacks",
+      "title": "Meltdown Hacks",
+      "start": null,
+      "end": null,
+      "url": "https://meltdown-hacks.devpost.com/",
+      "source": "Devpost",
+      "mode": "Online",
+      "location": "Online",
+      "theme": "Open to All",
+      "description": "Markham Hackers",
+      "prizes": "$CAD 0",
+      "participants": "21",
+      "institute": "",
+      "scraped_at": "2026-12-10T21:39:00.830388+00:00"
     },
     {
       "id": "devpost-neuroquest-exploring-the-science-of-the-mind",
@@ -1790,9 +1774,9 @@
       "theme": "Open to All",
       "description": "GlobalInnovationLeague",
       "prizes": "$0",
-      "participants": "146",
+      "participants": "147",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.384972+00:00"
+      "scraped_at": "2026-12-10T21:39:00.344858+00:00"
     },
     {
       "id": "devpost-ovo-hack-48",
@@ -1806,9 +1790,9 @@
       "theme": "AI",
       "description": "Ovo Talent",
       "prizes": "$0",
-      "participants": "140",
+      "participants": "144",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:38.032774+00:00"
+      "scraped_at": "2026-12-10T21:39:00.942534+00:00"
     },
     {
       "id": "devpost-open-sourcery-f26-showcase",
@@ -1824,7 +1808,7 @@
       "prizes": "$0",
       "participants": "2",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.814132+00:00"
+      "scraped_at": "2026-12-10T21:39:00.830715+00:00"
     },
     {
       "id": "devpost-ryze-hacks-2026",
@@ -1838,9 +1822,25 @@
       "theme": "Open to All",
       "description": "ryze",
       "prizes": "$3,260",
-      "participants": "343",
+      "participants": "409",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.814248+00:00"
+      "scraped_at": "2026-12-10T21:39:00.032008+00:00"
+    },
+    {
+      "id": "devpost-smart-infrastructure",
+      "title": "Smart Infrastructure",
+      "start": null,
+      "end": null,
+      "url": "https://smart-infrastructure.devpost.com/",
+      "source": "Devpost",
+      "mode": "Online",
+      "location": "Online",
+      "theme": "Open to All",
+      "description": "GlobalInnovationLeague",
+      "prizes": "$0",
+      "participants": "31",
+      "institute": "",
+      "scraped_at": "2026-12-10T21:39:00.830248+00:00"
     },
     {
       "id": "devpost-urbanforge-engineering-tomorrow-s-cities",
@@ -1854,9 +1854,9 @@
       "theme": "Open to All",
       "description": "GlobalInnovationLeague",
       "prizes": "$0",
-      "participants": "148",
+      "participants": "153",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.384923+00:00"
+      "scraped_at": "2026-12-10T21:39:00.344713+00:00"
     },
     {
       "id": "devpost-westlake-chaparrals-hack",
@@ -1870,9 +1870,9 @@
       "theme": "Open to All",
       "description": "Westlake High School",
       "prizes": "$0",
-      "participants": "12",
+      "participants": "15",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:37.814035+00:00"
+      "scraped_at": "2026-12-10T21:39:00.830513+00:00"
     },
     {
       "id": "devpost-zyrelyx-global-ai-hackathon",
@@ -1886,9 +1886,9 @@
       "theme": "AI",
       "description": "Zyrelyx",
       "prizes": "$15,000",
-      "participants": "689",
+      "participants": "737",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:36.730774+00:00"
+      "scraped_at": "2026-12-10T21:38:59.918460+00:00"
     },
     {
       "id": "devpost-checkpoint-1-games-for-good",
@@ -1902,9 +1902,9 @@
       "theme": "AI",
       "description": "Checkpoint",
       "prizes": "$15,560",
-      "participants": "244",
+      "participants": "249",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:38.032661+00:00"
+      "scraped_at": "2026-12-10T21:39:00.942380+00:00"
     },
     {
       "id": "devpost-evensonarisnord",
@@ -1918,9 +1918,9 @@
       "theme": "Open to All",
       "description": "HoustonHacks2026",
       "prizes": "$150",
-      "participants": "160",
+      "participants": "163",
       "institute": "",
-      "scraped_at": "2026-12-09T19:42:38.032704+00:00"
+      "scraped_at": "2026-12-10T21:39:00.942438+00:00"
     }
   ]
 }
